@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Lila Nails en Bogotá. Consulta la ubicación y los horarios, mira los diseños de uñas y pide tu cita por WhatsApp. Plantilla de ejemplo.">
+  <meta name="theme-color" content="#6e4f99">
+  <title>Lila Nails · Agenda tu próximo corte</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a href="#contenido" class="skip-link">Saltar al contenido</a>
+  <div class="page-shell">
+    <header class="page-header">
+      <a href="#contenido" class="brand-mark" aria-label="Ir al inicio"><img src="assets/logo.svg" width="43" height="43" alt=""><span>TUS UÑAS.<br>TU MOMENTO.</span></a>
+      <span id="example-label" class="example-label">Plantilla de ejemplo</span>
+    </header>
+    <main id="contenido" tabindex="-1">
+      <section class="intro" aria-labelledby="business-name">
+        <p class="eyebrow">TUS UÑAS, A UN MENSAJE</p>
+        <h1 id="business-name">Lila Nails<span aria-hidden="true">.</span></h1>
+        <p id="tagline" class="tagline">Un color nuevo. Así de fácil.</p>
+        <p class="city-line"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span id="city">Bogotá, Colombia</span></p>
+        <a id="primary-booking" class="booking-button" href="#contacto" data-booking><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.9 7L3 20l1.5-5.1A8 8 0 1 1 20 11.5Z"/><path d="M8 8c0 4 4 7 7 7l1-2-3-1-1 1-2-2 1-1-2-3Z"/></svg>Agendar por WhatsApp</a>
+        <p id="booking-help" class="booking-help">Escríbenos y confirma tu hora por chat.</p>
+        <p id="booking-notice" class="booking-notice" role="status" tabindex="-1" hidden></p>
+        <div class="quick-links"><a href="#horarios">Ver horarios</a><span aria-hidden="true">·</span><a id="quick-map" href="https://www.google.com/maps/search/?api=1&amp;query=Bogota%2C%20Colombia" target="_blank" rel="noopener noreferrer">Cómo llegar<span class="sr-only"> (abre el mapa en otra pestaña)</span></a></div>
+      </section>
+      <div class="business-details" id="contacto">
+        <section class="detail-block" aria-labelledby="location-title">
+          <div class="detail-title"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 10c0 5-7 11-7 11S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><h2 id="location-title">Ven a visitarnos</h2></div>
+          <p id="address" class="address">Dirección del negocio por completar.</p>
+          <p id="location-city" class="secondary-text">Bogotá, Colombia</p>
+          <a id="directions" class="text-link" href="https://www.google.com/maps/search/?api=1&amp;query=Bogota%2C%20Colombia" target="_blank" rel="noopener noreferrer">Abrir mapa de Bogotá<span class="sr-only"> (abre otra pestaña)</span></a>
+          <a id="phone-link" class="phone-link" hidden></a>
+        </section>
+        <section class="detail-block" id="horarios" aria-labelledby="hours-title">
+          <div class="detail-title"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><h2 id="hours-title">Horarios</h2></div>
+          <dl id="hours-list" class="hours-list"><div><dt>Lunes a viernes</dt><dd>9:00 a. m. – 7:00 p. m.</dd></div><div><dt>Sábado</dt><dd>9:00 a. m. – 6:00 p. m.</dd></div><div><dt>Domingo</dt><dd>Cerrado</dd></div></dl>
+          <p id="hours-note" class="hours-note">Horario de ejemplo. Festivos: consultar.</p>
+        </section>
+      </div>
+      <section id="galeria" class="gallery-section" aria-labelledby="gallery-title">
+        <div class="gallery-heading"><h2 id="gallery-title">Un vistazo al estilo.</h2><span>Toca para ampliar</span></div>
+        <div id="gallery" class="gallery-grid"></div>
+        <p id="gallery-note" class="gallery-note">Fotografías de ejemplo para personalizar.</p>
+        <noscript><p class="gallery-note">Activa JavaScript para ver las fotos y usar la reserva por WhatsApp.</p></noscript>
+      </section>
+    </main>
+    <footer class="page-footer"><p>© <span id="year">2026</span> <span id="footer-name">Lila Nails</span></p><span id="footer-label">Diseño de ejemplo</span></footer>
+  </div>
+  <div class="mobile-booking-bar"><a class="booking-button" href="#contacto" data-booking><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.9 7L3 20l1.5-5.1A8 8 0 1 1 20 11.5Z"/><path d="M8 8c0 4 4 7 7 7l1-2-3-1-1 1-2-2 1-1-2-3Z"/></svg>Agendar por WhatsApp</a></div>
+  <dialog id="photo-dialog" aria-labelledby="photo-title"><div class="dialog-top"><h2 id="photo-title">Fotografía</h2><button id="close-photo" class="close-button" aria-label="Cerrar fotografía">✕</button></div><img id="full-photo" alt=""></dialog>
+</body>
+</html>

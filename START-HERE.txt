@@ -1,0 +1,7 @@
+LILA NAILS — QUICK START
+
+Open index.html to preview the page.
+Edit config.js for business name, location, hours, WhatsApp, and photos.
+No Node.js setup is needed.
+Upload the files yourself when ready.
+See README.md for the settings reference.
